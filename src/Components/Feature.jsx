@@ -46,7 +46,10 @@ export default function Feature() {
   ];
 
   return (
-    <div className="w-full py-20 overflow-x-hidden">
+    <div
+      className="w-full py-20 overflow-x-hidden"
+   
+    >
       {/* Heading */}
       <motion.div
         initial={{ y: 20, opacity: 0 }}

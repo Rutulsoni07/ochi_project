@@ -2,7 +2,10 @@ import React from 'react'
 
 export default function Award() {
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-6">
+    <div
+      className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-6"
+      
+    >
       {/* Card 1 */}
       <div className="bg-[#004d40] text-[#d6f04c] rounded-xl flex flex-col justify-between p-8 min-h-[250px]">
         <div className="flex justify-center items-center flex-1">
